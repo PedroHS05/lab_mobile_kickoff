@@ -3,7 +3,7 @@ import '../../domain/repositories/servico_repository.dart';
 
 class ServicoRepositoryFake implements ServicoRepository {
   final List<Servico> _servicos = [];
-
+  
   @override
   List<Servico> listar() {
     return _servicos;
